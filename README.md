@@ -24,7 +24,7 @@ A Bash-based Linux toolkit for backup creation and basic system monitoring.
 
 ## How to Run
 
-### Make the script executable
+### Make the script executable and run it
 ```bash
 chmod +x backup_monitor.sh
 ./backup_monitor.sh
